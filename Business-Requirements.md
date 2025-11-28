@@ -4,7 +4,6 @@
 * Provide an automatic, reliable and cost‑effective plant care system (irrigation, soil/climate monitoring) to maintain plant health and optimize water and labor usage.
 
 ## Secondary goals:
-* Reduce water consumption by at least 20–40% through sensors and weather adjustments.
 * Reduce labor required for manual watering.
 * Provide alerts and transparent reporting on plant status and system health.
 * Ensure scalability and ability to integrate with smart‑home/farm systems.
@@ -21,13 +20,9 @@
 # Stakeholders
 * Property owners / end users.
 * Technical support / installers / installation crews.
-* Project manager / product manager.
-* Equipment suppliers (controllers, valves, sensors).
-* Regulators / water utility (issues of water use and backflow prevention).
 
 # Success criteria (measurable)
 
-* Required water reduction: at least 20% compared to manual/traditional watering within the first 6 months.
 * Proportion of time target soil moisture is maintained within ±10% — ≥80% during scheduled periods.
 * Mean time to detect an incident (leak/failure) — ≤5 minutes from anomaly start.
 * System availability (controller + cloud service) — ≥99% per month (excluding scheduled maintenance).
